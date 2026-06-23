@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahmut Akarsu — Yazılım Mühendisi</title>
+    <meta name="description" content="Mahmut Akarsu - Backend, AI ve Full Stack projeler portföyü">
+    <style>
+        :root {
+            --bg: #0a0a0f;
+            --surface: #12121a;
+            --card: #1a1a26;
+            --border: #2a2a3a;
+            --primary: #6366f1;
+            --primary-light: #818cf8;
+            --accent: #22d3ee;
+            --text: #e4e4e7;
+            --text-muted: #a1a1aa;
+            --text-dim: #71717a;
+            --success: #34d399;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
+        a { color: var(--primary-light); text-decoration: none; transition: color 0.2s; }
+        a:hover { color: var(--accent); }
+
+        .hero {
+            min-height: 60vh;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center;
+            padding: 80px 24px 60px;
+            background: radial-gradient(ellipse at 50% 0%, rgba(99,102,241,0.12) 0%, transparent 60%);
+            position: relative;
+        }
+        .hero::after {
+            content: '';
+            position: absolute; bottom: 0; left: 0; right: 0; height: 1px;
+            background: linear-gradient(90deg, transparent, var(--border), transparent);
+        }
+        .hero-content { max-width: 680px; }
+        .hero h1 { font-size: 2.8rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 8px; }
+        .hero h1 span { background: linear-gradient(135deg, var(--primary-light), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .hero .subtitle { font-size: 1.15rem; color: var(--text-muted); margin-bottom: 20px; max-width: 520px; margin-left: auto; margin-right: auto; }
+        .hero-links { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+        .hero-links a {
+            display: inline-flex; align-items: center; gap: 6px;
+            padding: 10px 22px; border-radius: 8px; font-weight: 600; font-size: 0.9rem;
+            transition: all 0.2s;
+        }
+        .btn-primary { background: var(--primary); color: #fff; }
+        .btn-primary:hover { background: var(--primary-light); color: #fff; transform: translateY(-1px); }
+        .btn-outline { border: 1px solid var(--border); color: var(--text); background: transparent; }
+        .btn-outline:hover { border-color: var(--primary); color: var(--primary-light); }
+
+        .section { padding: 60px 24px; max-width: 1100px; margin: 0 auto; }
+        .section-title {
+            font-size: 1.6rem; font-weight: 700; margin-bottom: 8px;
+            display: flex; align-items: center; gap: 10px;
+        }
+        .section-title::before {
+            content: ''; width: 4px; height: 28px; background: var(--primary); border-radius: 2px;
+        }
+        .section-desc { color: var(--text-muted); margin-bottom: 32px; font-size: 0.95rem; }
+
+        .stats {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 16px; margin-bottom: 48px; max-width: 600px; margin-left: auto; margin-right: auto;
+        }
+        .stat-card {
+            background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+            padding: 20px; text-align: center;
+        }
+        .stat-card .num { font-size: 2rem; font-weight: 800; color: var(--primary-light); }
+        .stat-card .label { font-size: 0.8rem; color: var(--text-dim); text-transform: uppercase; letter-spacing: 1px; margin-top: 4px; }
+
+        .projects-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+            padding: 24px; transition: all 0.25s; position: relative; overflow: hidden;
+        }
+        .project-card:hover { border-color: var(--primary); transform: translateY(-3px); box-shadow: 0 8px 30px rgba(99,102,241,0.1); }
+        .project-card .badge {
+            display: inline-block; font-size: 0.7rem; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 1px; padding: 3px 10px; border-radius: 20px; margin-bottom: 12px;
+        }
+        .badge-live { background: rgba(52,211,153,0.15); color: var(--success); }
+        .badge-ai { background: rgba(99,102,241,0.15); color: var(--primary-light); }
+        .badge-saas { background: rgba(34,211,238,0.15); color: var(--accent); }
+        .badge-ml { background: rgba(251,146,60,0.15); color: #fb923c; }
+        .badge-fullstack { background: rgba(168,85,247,0.15); color: #a855f7; }
+        .project-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 8px; }
+        .project-card p { font-size: 0.88rem; color: var(--text-muted); margin-bottom: 14px; line-height: 1.55; }
+        .tech-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+        .tech-tag {
+            font-size: 0.73rem; padding: 3px 10px; border-radius: 6px;
+            background: rgba(255,255,255,0.05); color: var(--text-dim); border: 1px solid var(--border);
+        }
+        .project-links { display: flex; gap: 12px; }
+        .project-links a { font-size: 0.85rem; font-weight: 600; }
+
+        .experience { max-width: 700px; }
+        .exp-item {
+            position: relative; padding-left: 28px; padding-bottom: 28px;
+            border-left: 2px solid var(--border);
+        }
+        .exp-item:last-child { border-left-color: transparent; padding-bottom: 0; }
+        .exp-item::before {
+            content: ''; position: absolute; left: -7px; top: 4px;
+            width: 12px; height: 12px; border-radius: 50%;
+            background: var(--primary); border: 2px solid var(--bg);
+        }
+        .exp-item h3 { font-size: 1rem; font-weight: 700; }
+        .exp-item .role { font-size: 0.9rem; color: var(--primary-light); font-weight: 600; }
+        .exp-item .date { font-size: 0.8rem; color: var(--text-dim); margin-bottom: 6px; }
+        .exp-item p { font-size: 0.88rem; color: var(--text-muted); }
+
+        .skills-grid {
+            display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px;
+        }
+        .skill-card {
+            background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px;
+        }
+        .skill-card h4 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary-light); margin-bottom: 10px; font-weight: 700; }
+        .skill-items { display: flex; flex-wrap: wrap; gap: 6px; }
+        .skill-items span {
+            font-size: 0.8rem; padding: 4px 12px; border-radius: 6px;
+            background: rgba(255,255,255,0.04); color: var(--text-muted); border: 1px solid var(--border);
+        }
+
+        footer {
+            text-align: center; padding: 40px 24px; border-top: 1px solid var(--border);
+            color: var(--text-dim); font-size: 0.85rem;
+        }
+        footer .links { display: flex; gap: 24px; justify-content: center; margin-bottom: 12px; }
+        footer .links a { color: var(--text-muted); font-weight: 600; }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .projects-grid { grid-template-columns: 1fr; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Mahmut <span>Akarsu</span></h1>
+        <p class="subtitle">Backend mimarileri, yapay zeka pipeline'ları ve ölçeklenebilir SaaS ürünleri geliştiren Yazılım Mühendisi.</p>
+        <div class="stats">
+            <div class="stat-card"><div class="num" id="repo-count">30+</div><div class="label">Repo</div></div>
+            <div class="stat-card"><div class="num">4+</div><div class="label">İş Deneyimi</div></div>
+            <div class="stat-card"><div class="num">6+</div><div class="label">Canlı Proje</div></div>
+        </div>
+        <div class="hero-links">
+            <a href="https://github.com/mahmut-akarsu" target="_blank" class="btn-primary">GitHub</a>
+            <a href="https://www.linkedin.com/in/mahmut-akarsu-2ba899246/" target="_blank" class="btn-outline">LinkedIn</a>
+            <a href="mailto:mahmut.akarsu@yandex.com" class="btn-outline">İletişim</a>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Seçilmiş Projeler</h2>
+    <p class="section-desc">Üretime alınmış platformlar, SaaS ürünleri ve AI çözümleri.</p>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <span class="badge badge-live">Canlıda</span>
+            <h3>TourPointSide</h3>
+            <p>Tarihi mekanların dijital tanıtımını yapan kiosk tabanlı turizm platformu. CI/CD pipeline, load test altyapısı ve otomatik deploy sistemi ile üretime alındı.</p>
+            <div class="tech-tags">
+                <span>Node.js</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>CI/CD</span>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-saas">SaaS</span>
+            <h3>E-Ticaret Analitik Platformları</h3>
+            <p>Ozon ve Trendyol pazaryerleri için SKU bazlı rakip analizi, otomatik fiyatlandırma ve stok takip. Playwright ile otonom veri toplama katmanı.</p>
+            <div class="tech-tags">
+                <span>FastAPI</span><span>React</span><span>Docker</span><span>Playwright</span><span>SQLite</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/ozon-seller-competitor" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-ml">ML</span>
+            <h3>Etikla — Değerleme Platformu</h3>
+            <p>CatBoost modeli ile araç ve gayrimenkul değerleme tahmini yapan end-to-end ML pipeline. FastAPI backend ve monorepo mimarisi.</p>
+            <div class="tech-tags">
+                <span>FastAPI</span><span>CatBoost</span><span>Python</span><span>Monorepo</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/etikla" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-ai">AI</span>
+            <h3>Deep Research Agent</h3>
+            <p>LLM ve SLM destekli, çoklu kaynak üzerinden otonom araştırma yapan ajan sistemi. RAG mimarisi, vektörel bilgi tabanı ve kod üretebilen interpreter.</p>
+            <div class="tech-tags">
+                <span>Python</span><span>LangChain</span><span>RAG</span><span>ChromaDB</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/Deep-Research-Agent" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Krashen App</h3>
+            <p>Comprehensible Input teorisini AI ile buluşturan dil öğrenme platformu. Asenkron task yönetimi, Redis önbellekleme ve JWT kimlik doğrulama.</p>
+            <div class="tech-tags">
+                <span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>Celery</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/krashen_app" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Mindshift ERP/CRM</h3>
+            <p>Kurumsal kaynak planlama ve müşteri yönetim sistemi. Django REST backend ve Next.js frontend ile modüler fullstack mimari.</p>
+            <div class="tech-tags">
+                <span>Django</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/mindshift-fullstack" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-ai">AI</span>
+            <h3>Teknofest 5G Yol Güvenliği</h3>
+            <p>Flutter mobil uygulama ve Python ML backend ile 5G altyapısında yol güvenliği sağlayan Teknofest yarışma projesi.</p>
+            <div class="tech-tags">
+                <span>Dart/Flutter</span><span>Python</span><span>C++</span><span>ML</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/teknofest-2026-5g-road-safety" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-saas">SaaS</span>
+            <h3>Sahibinden Periyodik SaaS</h3>
+            <p>Sahibinden.com ilanlarını periyodik olarak takip eden ve değişiklikleri bildiren otomasyon platformu.</p>
+            <div class="tech-tags">
+                <span>Python</span><span>Automation</span><span>Scraping</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/sahibinden-periyodik-saas" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <span class="badge badge-ml">ML</span>
+            <h3>LSTM Tarım Tahmini</h3>
+            <p>LSTM derin öğrenme modeli ile tarımsal su ihtiyacını tahmin eden zaman serisi analiz projesi.</p>
+            <div class="tech-tags">
+                <span>Python</span><span>LSTM</span><span>TensorFlow</span><span>Pandas</span>
+            </div>
+            <div class="project-links">
+                <a href="https://github.com/mahmut-akarsu/lstm-agriculture-project" target="_blank">GitHub →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Deneyim</h2>
+    <p class="section-desc">Profesyonel iş deneyimlerim.</p>
+    <div class="experience">
+        <div class="exp-item">
+            <h3>izai</h3>
+            <div class="role">Yazılım Mühendisi (Mimari & Geliştirme)</div>
+            <div class="date">Nisan 2026 – Halen</div>
+            <p>Verilerden ölçeklenebilir public içgörüler üreten platformun yazılım mimarisini tasarlıyor, veri pipeline'ları ve API katmanlarını geliştiriyorum.</p>
+        </div>
+        <div class="exp-item">
+            <h3>Juvo Impact</h3>
+            <div class="role">Yazılım Geliştirici (Full Stack & AI)</div>
+            <div class="date">Temmuz 2025 – Nisan 2026</div>
+            <p>CRM, web ve mobil uygulamaların backend servislerini geliştirdim. TourPointSide turizm platformunu üretime aldım.</p>
+        </div>
+        <div class="exp-item">
+            <h3>Turkcell Global Bilgi A.Ş.</h3>
+            <div class="role">Yazılım Stajyeri</div>
+            <div class="date">Şubat 2025 – Nisan 2025</div>
+            <p>IIS log analizi yapan full-stack dashboard geliştirdim. Python, Elasticsearch ve React ile gerçek zamanlı görselleştirme.</p>
+        </div>
+        <div class="exp-item">
+            <h3>Ucanble Technology</h3>
+            <div class="role">Yapay Zeka Stajyeri</div>
+            <div class="date">Ekim 2024 – Aralık 2024</div>
+            <p>OpenCV tabanlı görüntü işleme modellerini optimize edip REST API üzerinden servis edilebilir hale getirdim.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <h2 class="section-title">Teknik Yetkinlikler</h2>
+    <p class="section-desc">Günlük kullandığım teknolojiler ve araçlar.</p>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h4>Backend & Mimari</h4>
+            <div class="skill-items">
+                <span>Python</span><span>FastAPI</span><span>Node.js</span><span>Django</span><span>Microservices</span><span>REST API</span><span>Redis</span><span>Celery</span>
+            </div>
+        </div>
+        <div class="skill-card">
+            <h4>AI & Veri</h4>
+            <div class="skill-items">
+                <span>LangChain</span><span>RAG</span><span>BERT</span><span>CatBoost</span><span>LSTM</span><span>OpenCV</span><span>ChromaDB</span><span>Pandas</span>
+            </div>
+        </div>
+        <div class="skill-card">
+            <h4>Frontend & Mobil</h4>
+            <div class="skill-items">
+                <span>React.js</span><span>Next.js</span><span>React Native</span><span>TypeScript</span><span>Flutter</span>
+            </div>
+        </div>
+        <div class="skill-card">
+            <h4>DevOps & Araçlar</h4>
+            <div class="skill-items">
+                <span>Docker</span><span>Git</span><span>Linux</span><span>CI/CD</span><span>PostgreSQL</span><span>Elasticsearch</span><span>Playwright</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="links">
+        <a href="https://github.com/mahmut-akarsu" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/mahmut-akarsu-2ba899246/" target="_blank">LinkedIn</a>
+        <a href="mailto:mahmut.akarsu@yandex.com">E-posta</a>
+    </div>
+    <p>&copy; 2026 Mahmut Akarsu</p>
+</footer>
+
+</body>
+</html>
