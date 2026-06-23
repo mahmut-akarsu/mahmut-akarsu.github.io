@@ -73,7 +73,7 @@
         .project-card p { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; line-height: 1.5; }
         .tech-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
         .tech-tag { font-size: 0.66rem; padding: 2px 7px; border-radius: 4px; background: rgba(255,255,255,0.04); color: var(--text-dim); border: 1px solid var(--border); }
-        .project-links a { font-size: 0.78rem; font-weight: 600; }
+        .project-links { display: none; }
 
         .experience { max-width: 700px; }
         .exp-item { position: relative; padding-left: 22px; padding-bottom: 22px; border-left: 2px solid var(--border); }
@@ -132,7 +132,6 @@
             <h3>TourPointSide — Turizm Kiosk Platformu</h3>
             <p>Tarihi mekanların dijital tanıtımını yapan kiosk tabanlı turizm platformu. CI/CD pipeline, load test altyapısı ve otomatik deploy sistemi ile üretime alındı.</p>
             <div class="tech-tags"><span>Node.js</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>CI/CD</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/kiosk_app" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ecommerce fullstack">
@@ -140,7 +139,6 @@
             <h3>Pazaryeri Rakip Analiz Platformu</h3>
             <p>SKU bazlı rakip kıyaslama ve kampanya fikri üreten analitik platform. E-ticaret satıcıları için veri odaklı karar destek sistemi.</p>
             <div class="tech-tags"><span>Python</span><span>FastAPI</span><span>Data Analysis</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ozon-seller-competitor" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ecommerce fullstack">
@@ -148,7 +146,6 @@
             <h3>E-Ticaret Stok & Barkod Yönetim Paneli</h3>
             <p>Pazaryeri operasyonları için merkezi stok takip, barkod eşleştirme ve envanter yönetim arayüzü. Docker ile containerize edildi.</p>
             <div class="tech-tags"><span>JavaScript</span><span>React</span><span>Python</span><span>Docker</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/barkod_ozon_saas" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ai">
@@ -156,7 +153,6 @@
             <h3>Otonom Derin Araştırma Ajanı</h3>
             <p>LLM ve SLM destekli, çoklu kaynak üzerinden otonom araştırma yapan ajan sistemi. RAG mimarisi, vektörel bilgi tabanı ve kod üretebilen interpreter.</p>
             <div class="tech-tags"><span>Python</span><span>LangChain</span><span>RAG</span><span>ChromaDB</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Deep-Research-Agent" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ai">
@@ -164,7 +160,6 @@
             <h3>Etikla — Araç & Gayrimenkul Değerleme Sistemi</h3>
             <p>CatBoost modeli ile araç ve gayrimenkul değerleme tahmini yapan end-to-end ML pipeline. FastAPI backend, inference API ve monorepo mimarisi.</p>
             <div class="tech-tags"><span>FastAPI</span><span>CatBoost</span><span>Python</span><span>Monorepo</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/etikla" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ai">
@@ -172,7 +167,6 @@
             <h3>YOLO İnsan Poz Algılama Pipeline'ı</h3>
             <p>CVAT etiketlemelerini YOLO formatına dönüştürüp poz algılama modeli eğiten uçtan uca ML pipeline. Model eğitimi ve inference otomasyonu.</p>
             <div class="tech-tags"><span>Python</span><span>YOLO</span><span>OpenCV</span><span>CVAT</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Yolo-Pose-Detection" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ai">
@@ -180,7 +174,6 @@
             <h3>RAG Tabanlı Soru-Yanıt Motoru</h3>
             <p>Retrieval-Augmented Generation mimarisi ile vektörel arama ve bağlama dayalı yanıt üretimi.</p>
             <div class="tech-tags"><span>Python</span><span>LangChain</span><span>RAG</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/rag-mvp" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack ai">
@@ -188,7 +181,6 @@
             <h3>Krashen — AI Destekli Dil Öğrenme Platformu</h3>
             <p>Comprehensible Input teorisini yapay zeka ile buluşturan platform. Asenkron task yönetimi, Redis önbellekleme ve JWT kimlik doğrulama.</p>
             <div class="tech-tags"><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>Celery</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/krashen_app" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
@@ -196,7 +188,6 @@
             <h3>Mindshift — Kurumsal ERP/CRM Sistemi</h3>
             <p>Kurumsal kaynak planlama ve müşteri yönetim sistemi. Django REST backend ve Next.js frontend ile modüler fullstack mimari.</p>
             <div class="tech-tags"><span>Django</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/mindshift-fullstack" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
@@ -204,7 +195,6 @@
             <h3>Laboratuvar Yönetim Sistemi</h3>
             <p>Spring Boot, React ve PostgreSQL ile kimlik doğrulama ve yetkilendirme altyapısına sahip laboratuvar yönetim uygulaması.</p>
             <div class="tech-tags"><span>Java</span><span>Spring Boot</span><span>React</span><span>PostgreSQL</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Laboratory-Management-System-" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
@@ -212,7 +202,6 @@
             <h3>Sunucu Log Analiz Dashboard'u</h3>
             <p>IIS sunucu loglarını Elasticsearch'e indexleyerek React üzerinde gerçek zamanlı analiz ve görselleştirme sağlayan dashboard.</p>
             <div class="tech-tags"><span>React</span><span>Elasticsearch</span><span>Python</span><span>Node.js</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/iis-log-analyzer" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
@@ -220,7 +209,6 @@
             <h3>Danışmanlık CRM — Müşteri Takip Sistemi</h3>
             <p>Vize danışmanlık firması için müşteri ve başvuru süreçlerini yöneten CRM uygulaması.</p>
             <div class="tech-tags"><span>PHP</span><span>MySQL</span><span>CRM</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/countrtvize-crm-app" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="iot">
@@ -228,7 +216,6 @@
             <h3>Akıllı Priz Kontrol CLI & SDK</h3>
             <p>Tapo P100 akıllı priz için Python CLI ve SDK. IoT cihaz yönetimi, zamanlama ve otomasyon desteği.</p>
             <div class="tech-tags"><span>Python</span><span>CLI</span><span>IoT</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/tapo-plug-cli" target="_blank">GitHub →</a></div>
         </div>
 
     </div>
