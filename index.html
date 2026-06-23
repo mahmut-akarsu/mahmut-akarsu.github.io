@@ -9,21 +9,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
-            --bg: #0a0a0f;
-            --surface: #12121a;
-            --card: #16161f;
-            --card-hover: #1c1c2a;
-            --border: #252535;
-            --primary: #6366f1;
-            --primary-light: #818cf8;
-            --accent: #22d3ee;
-            --text: #e4e4e7;
-            --text-muted: #a1a1aa;
-            --text-dim: #71717a;
-            --success: #34d399;
-            --orange: #fb923c;
-            --purple: #a855f7;
-            --rose: #fb7185;
+            --bg: #0a0a0f; --surface: #12121a; --card: #16161f; --card-hover: #1c1c2a;
+            --border: #252535; --primary: #6366f1; --primary-light: #818cf8; --accent: #22d3ee;
+            --text: #e4e4e7; --text-muted: #a1a1aa; --text-dim: #71717a;
+            --success: #34d399; --orange: #fb923c; --purple: #a855f7; --rose: #fb7185;
         }
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; }
@@ -31,15 +20,15 @@
         a:hover { color: var(--accent); }
 
         .hero {
-            min-height: 50vh; display: flex; align-items: center; justify-content: center;
-            text-align: center; padding: 70px 24px 50px;
+            min-height: 45vh; display: flex; align-items: center; justify-content: center;
+            text-align: center; padding: 60px 24px 40px;
             background: radial-gradient(ellipse at 50% 0%, rgba(99,102,241,0.1) 0%, transparent 60%);
             position: relative;
         }
-        .hero::after { content: ''; position: absolute; bottom: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--border), transparent); }
-        .hero h1 { font-size: 2.6rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 6px; }
+        .hero::after { content:''; position:absolute; bottom:0; left:0; right:0; height:1px; background:linear-gradient(90deg,transparent,var(--border),transparent); }
+        .hero h1 { font-size: 2.5rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 6px; }
         .hero h1 span { background: linear-gradient(135deg, var(--primary-light), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .hero .subtitle { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 18px; max-width: 560px; margin-left: auto; margin-right: auto; }
+        .hero .subtitle { font-size: 1rem; color: var(--text-muted); margin-bottom: 18px; max-width: 560px; margin-left: auto; margin-right: auto; }
         .hero-links { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
         .hero-links a { display: inline-flex; align-items: center; gap: 6px; padding: 9px 20px; border-radius: 8px; font-weight: 600; font-size: 0.88rem; transition: all 0.2s; }
         .btn-primary { background: var(--primary); color: #fff !important; }
@@ -47,28 +36,29 @@
         .btn-outline { border: 1px solid var(--border); color: var(--text) !important; background: transparent; }
         .btn-outline:hover { border-color: var(--primary); color: var(--primary-light) !important; }
 
-        .section { padding: 50px 24px; max-width: 1200px; margin: 0 auto; }
-        .section-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 10px; }
-        .section-title::before { content: ''; width: 4px; height: 26px; background: var(--primary); border-radius: 2px; }
-        .section-desc { color: var(--text-muted); margin-bottom: 28px; font-size: 0.92rem; }
+        .section { padding: 44px 24px; max-width: 1200px; margin: 0 auto; }
+        .section-title { font-size: 1.4rem; font-weight: 700; margin-bottom: 4px; display: flex; align-items: center; gap: 10px; }
+        .section-title::before { content:''; width:4px; height:24px; background:var(--primary); border-radius:2px; }
+        .section-desc { color: var(--text-muted); margin-bottom: 20px; font-size: 0.9rem; }
 
-        .filter-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+        .filter-bar { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; }
         .filter-btn {
-            padding: 6px 16px; border-radius: 20px; font-size: 0.8rem; font-weight: 600;
+            padding: 5px 14px; border-radius: 20px; font-size: 0.78rem; font-weight: 600;
             background: var(--card); border: 1px solid var(--border); color: var(--text-muted);
-            cursor: pointer; transition: all 0.2s;
+            cursor: pointer; transition: all 0.2s; font-family: inherit;
         }
         .filter-btn:hover, .filter-btn.active { background: var(--primary); border-color: var(--primary); color: #fff; }
+        .project-count { font-size: 0.82rem; color: var(--text-dim); margin-bottom: 16px; }
 
-        .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+        .projects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
         .project-card {
             background: var(--card); border: 1px solid var(--border); border-radius: 12px;
-            padding: 20px; transition: all 0.25s; position: relative;
+            padding: 18px; transition: all 0.25s; position: relative;
         }
         .project-card:hover { border-color: var(--primary); transform: translateY(-2px); box-shadow: 0 6px 24px rgba(99,102,241,0.08); background: var(--card-hover); }
         .project-card .badge {
-            display: inline-block; font-size: 0.65rem; font-weight: 700; text-transform: uppercase;
-            letter-spacing: 0.8px; padding: 2px 8px; border-radius: 16px; margin-bottom: 8px;
+            display: inline-block; font-size: 0.62rem; font-weight: 700; text-transform: uppercase;
+            letter-spacing: 0.8px; padding: 2px 8px; border-radius: 14px; margin-bottom: 6px;
         }
         .badge-live { background: rgba(52,211,153,0.15); color: var(--success); }
         .badge-ai { background: rgba(99,102,241,0.15); color: var(--primary-light); }
@@ -78,35 +68,33 @@
         .badge-tool { background: rgba(251,113,133,0.15); color: var(--rose); }
         .badge-data { background: rgba(52,211,153,0.1); color: #6ee7b7; }
         .badge-mobile { background: rgba(251,146,60,0.1); color: #fbbf24; }
-        .project-card h3 { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
-        .project-card p { font-size: 0.82rem; color: var(--text-muted); margin-bottom: 10px; line-height: 1.5; }
-        .tech-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 10px; }
-        .tech-tag { font-size: 0.68rem; padding: 2px 8px; border-radius: 5px; background: rgba(255,255,255,0.04); color: var(--text-dim); border: 1px solid var(--border); }
-        .project-links a { font-size: 0.8rem; font-weight: 600; }
+        .badge-game { background: rgba(168,85,247,0.1); color: #c084fc; }
+        .project-card h3 { font-size: 0.95rem; font-weight: 700; margin-bottom: 5px; }
+        .project-card p { font-size: 0.8rem; color: var(--text-muted); margin-bottom: 8px; line-height: 1.5; }
+        .tech-tags { display: flex; flex-wrap: wrap; gap: 4px; margin-bottom: 8px; }
+        .tech-tag { font-size: 0.66rem; padding: 2px 7px; border-radius: 4px; background: rgba(255,255,255,0.04); color: var(--text-dim); border: 1px solid var(--border); }
+        .project-links a { font-size: 0.78rem; font-weight: 600; }
 
         .experience { max-width: 700px; }
-        .exp-item { position: relative; padding-left: 24px; padding-bottom: 24px; border-left: 2px solid var(--border); }
+        .exp-item { position: relative; padding-left: 22px; padding-bottom: 22px; border-left: 2px solid var(--border); }
         .exp-item:last-child { border-left-color: transparent; padding-bottom: 0; }
-        .exp-item::before { content: ''; position: absolute; left: -6px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background: var(--primary); border: 2px solid var(--bg); }
-        .exp-item h3 { font-size: 0.95rem; font-weight: 700; }
-        .exp-item .role { font-size: 0.85rem; color: var(--primary-light); font-weight: 600; }
-        .exp-item .date { font-size: 0.78rem; color: var(--text-dim); margin-bottom: 4px; }
-        .exp-item p { font-size: 0.85rem; color: var(--text-muted); }
+        .exp-item::before { content:''; position:absolute; left:-6px; top:4px; width:10px; height:10px; border-radius:50%; background:var(--primary); border:2px solid var(--bg); }
+        .exp-item h3 { font-size: 0.92rem; font-weight: 700; }
+        .exp-item .role { font-size: 0.84rem; color: var(--primary-light); font-weight: 600; }
+        .exp-item .date { font-size: 0.76rem; color: var(--text-dim); margin-bottom: 4px; }
+        .exp-item p { font-size: 0.82rem; color: var(--text-muted); }
 
-        .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 14px; }
-        .skill-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
-        .skill-card h4 { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary-light); margin-bottom: 8px; font-weight: 700; }
-        .skill-items { display: flex; flex-wrap: wrap; gap: 5px; }
-        .skill-items span { font-size: 0.76rem; padding: 3px 10px; border-radius: 5px; background: rgba(255,255,255,0.04); color: var(--text-muted); border: 1px solid var(--border); }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
+        .skill-card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+        .skill-card h4 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: var(--primary-light); margin-bottom: 8px; font-weight: 700; }
+        .skill-items { display: flex; flex-wrap: wrap; gap: 4px; }
+        .skill-items span { font-size: 0.74rem; padding: 3px 9px; border-radius: 4px; background: rgba(255,255,255,0.04); color: var(--text-muted); border: 1px solid var(--border); }
 
-        footer { text-align: center; padding: 36px 24px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 0.82rem; }
-        footer .links { display: flex; gap: 20px; justify-content: center; margin-bottom: 10px; }
+        footer { text-align: center; padding: 32px 24px; border-top: 1px solid var(--border); color: var(--text-dim); font-size: 0.8rem; }
+        footer .links { display: flex; gap: 20px; justify-content: center; margin-bottom: 8px; }
         footer .links a { color: var(--text-muted); font-weight: 600; }
 
-        @media (max-width: 600px) {
-            .hero h1 { font-size: 1.8rem; }
-            .projects-grid { grid-template-columns: 1fr; }
-        }
+        @media (max-width: 600px) { .hero h1 { font-size: 1.8rem; } .projects-grid { grid-template-columns: 1fr; } }
     </style>
 </head>
 <body>
@@ -114,7 +102,7 @@
 <section class="hero">
     <div class="hero-content">
         <h1>Mahmut <span>Akarsu</span></h1>
-        <p class="subtitle">Backend mimarileri, yapay zeka pipeline'ları ve ölçeklenebilir SaaS ürünleri geliştiren Yazılım Mühendisi.</p>
+        <p class="subtitle">Backend mimarileri, yapay zeka pipeline'ları ve ölçeklenebilir ürünler geliştiren Yazılım Mühendisi.</p>
         <div class="hero-links">
             <a href="https://github.com/mahmut-akarsu" target="_blank" class="btn-primary">GitHub</a>
             <a href="https://www.linkedin.com/in/mahmut-akarsu-2ba899246/" target="_blank" class="btn-outline">LinkedIn</a>
@@ -125,22 +113,24 @@
 
 <section class="section">
     <h2 class="section-title">Projeler</h2>
-    <p class="section-desc">Üretime alınmış platformlar, SaaS ürünleri, AI çözümleri ve araçlar.</p>
+    <p class="section-desc">Üretime alınmış platformlar, SaaS ürünleri, AI çözümleri, mobil uygulamalar ve daha fazlası.</p>
 
     <div class="filter-bar">
         <button class="filter-btn active" onclick="filterProjects('all')">Tümü</button>
         <button class="filter-btn" onclick="filterProjects('live')">Canlıda</button>
-        <button class="filter-btn" onclick="filterProjects('saas')">SaaS</button>
+        <button class="filter-btn" onclick="filterProjects('ecommerce')">E-Ticaret</button>
         <button class="filter-btn" onclick="filterProjects('ai')">AI & ML</button>
         <button class="filter-btn" onclick="filterProjects('fullstack')">Full Stack</button>
-        <button class="filter-btn" onclick="filterProjects('tool')">Araç & Otomasyon</button>
-        <button class="filter-btn" onclick="filterProjects('data')">Veri & Analitik</button>
         <button class="filter-btn" onclick="filterProjects('mobile')">Mobil</button>
+        <button class="filter-btn" onclick="filterProjects('tool')">Araç & IoT</button>
+        <button class="filter-btn" onclick="filterProjects('data')">Veri & Analitik</button>
+        <button class="filter-btn" onclick="filterProjects('game')">Oyun & Deneysel</button>
     </div>
+    <div class="project-count" id="projectCount"></div>
 
-    <div class="projects-grid">
+    <div class="projects-grid" id="projectsGrid">
 
-        <!-- CANLI PROJELER -->
+        <!-- ===== CANLI ===== -->
         <div class="project-card" data-category="live fullstack">
             <span class="badge badge-live">Canlıda</span>
             <h3>TourPointSide</h3>
@@ -152,53 +142,69 @@
         <div class="project-card" data-category="live fullstack">
             <span class="badge badge-live">Canlıda</span>
             <h3>Juvo Website MVP</h3>
-            <p>Juvo Impact şirket web sitesinin MVP versiyonu. Hızlı prototipleme ile canlıya alındı.</p>
+            <p>Juvo Impact şirket web sitesinin MVP versiyonu. Hızlı prototipleme ile tasarlanıp canlıya alındı.</p>
             <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/juvo-website-mvp" target="_blank">GitHub →</a></div>
         </div>
 
-        <!-- SAAS -->
-        <div class="project-card" data-category="saas tool">
-            <span class="badge badge-saas">SaaS</span>
-            <h3>Sahibinden Periyodik SaaS</h3>
-            <p>Sahibinden.com ilanlarını periyodik takip eden, değişiklikleri analiz edip kullanıcıya bildiren otomasyon platformu.</p>
-            <div class="tech-tags"><span>Python</span><span>Automation</span><span>Scraping</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/sahibinden-periyodik-saas" target="_blank">GitHub →</a></div>
+        <div class="project-card" data-category="live fullstack">
+            <span class="badge badge-live">Canlıda</span>
+            <h3>İklimsoy</h3>
+            <p>İklim ve çevre farkındalığı odaklı web platformu.</p>
+            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/iklimsoy" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="saas data">
-            <span class="badge badge-saas">SaaS</span>
-            <h3>E-Ticaret Analitik — Ozon Seller Competitor</h3>
-            <p>SKU bazlı rakip kıyaslama ve kampanya fikri üreten analitik platformu. Pazaryeri satıcıları için veri odaklı karar destek sistemi.</p>
+        <!-- ===== E-TİCARET ===== -->
+        <div class="project-card" data-category="ecommerce fullstack">
+            <span class="badge badge-saas">E-Ticaret</span>
+            <h3>Ozon Seller Competitor</h3>
+            <p>SKU bazlı rakip kıyaslama ve kampanya fikri üreten analitik platform. Pazaryeri satıcıları için veri odaklı karar destek sistemi.</p>
             <div class="tech-tags"><span>Python</span><span>FastAPI</span><span>Data Analysis</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/ozon-seller-competitor" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="saas tool">
-            <span class="badge badge-saas">SaaS</span>
+        <div class="project-card" data-category="ecommerce fullstack">
+            <span class="badge badge-saas">E-Ticaret</span>
             <h3>Barkod Ozon SaaS</h3>
-            <p>Ozon pazaryeri için barkod yönetimi ve ürün eşleştirme SaaS aracı. Toplu ürün işleme ve otomatik etiketleme.</p>
+            <p>Ozon pazaryeri için barkod yönetimi ve ürün eşleştirme aracı. Toplu ürün işleme ve otomatik etiketleme.</p>
             <div class="tech-tags"><span>JavaScript</span><span>Python</span><span>Docker</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/barkod_ozon_saas" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="saas fullstack">
-            <span class="badge badge-saas">SaaS</span>
+        <div class="project-card" data-category="ecommerce fullstack">
+            <span class="badge badge-saas">E-Ticaret</span>
             <h3>Stok Takip — Ozon</h3>
-            <p>Ozon pazaryeri için gerçek zamanlı stok takip ve yönetim paneli.</p>
+            <p>Ozon pazaryeri için gerçek zamanlı stok takip ve envanter yönetim paneli.</p>
             <div class="tech-tags"><span>JavaScript</span><span>Node.js</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/stok-takip-ozon" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="saas fullstack">
-            <span class="badge badge-saas">SaaS</span>
+        <div class="project-card" data-category="ecommerce fullstack">
+            <span class="badge badge-saas">E-Ticaret</span>
             <h3>Ozon Panel</h3>
-            <p>Ozon e-ticaret operasyonlarını tek panelden yönetmeyi sağlayan merkezi kontrol arayüzü.</p>
+            <p>Ozon e-ticaret operasyonlarını tek panelden yönetmeyi sağlayan merkezi yönetim arayüzü.</p>
             <div class="tech-tags"><span>JavaScript</span><span>React</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/ozon_panel" target="_blank">GitHub →</a></div>
         </div>
 
-        <!-- AI & ML -->
+        <div class="project-card" data-category="ecommerce fullstack">
+            <span class="badge badge-saas">E-Ticaret</span>
+            <h3>ECommerce Project</h3>
+            <p>Python tabanlı e-ticaret backend altyapısı. Ürün kataloğu, sipariş yönetimi ve ödeme entegrasyonu.</p>
+            <div class="tech-tags"><span>Python</span><span>Backend</span><span>REST API</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ECommerceProject" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="ecommerce tool">
+            <span class="badge badge-saas">E-Ticaret</span>
+            <h3>OSM Token Ads</h3>
+            <p>OpenStreetMap tabanlı konum hedeflemeli reklam ve token yönetim sistemi.</p>
+            <div class="tech-tags"><span>JavaScript</span><span>Maps API</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/osm-token-ads" target="_blank">GitHub →</a></div>
+        </div>
+
+        <!-- ===== AI & ML ===== -->
         <div class="project-card" data-category="ai">
             <span class="badge badge-ai">AI</span>
             <h3>Deep Research Agent</h3>
@@ -213,6 +219,14 @@
             <p>CatBoost modeli ile araç ve gayrimenkul değerleme tahmini yapan end-to-end ML pipeline. FastAPI backend ve monorepo mimarisi.</p>
             <div class="tech-tags"><span>FastAPI</span><span>CatBoost</span><span>Python</span><span>Monorepo</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/etikla" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="ai ml">
+            <span class="badge badge-ml">ML</span>
+            <h3>Etikla Backend</h3>
+            <p>Etikla değerleme platformunun bağımsız backend servisi. Model inference API'si ve veri işleme katmanı.</p>
+            <div class="tech-tags"><span>Python</span><span>FastAPI</span><span>ML</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/etikla-backend" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ai ml">
@@ -258,12 +272,12 @@
         <div class="project-card" data-category="ai">
             <span class="badge badge-ai">AI</span>
             <h3>Humariz</h3>
-            <p>Python ile geliştirilmiş yapay zeka tabanlı metin işleme ve dönüştürme aracı.</p>
+            <p>Yapay zeka destekli metin işleme ve dönüştürme aracı.</p>
             <div class="tech-tags"><span>Python</span><span>NLP</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/humariz" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="ai">
+        <div class="project-card" data-category="ai fullstack">
             <span class="badge badge-ai">AI</span>
             <h3>Movie Recommendation</h3>
             <p>İçerik tabanlı ve işbirlikçi filtreleme yöntemleri ile film öneri sistemi.</p>
@@ -271,8 +285,16 @@
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/movie_recommendation" target="_blank">GitHub →</a></div>
         </div>
 
-        <!-- FULLSTACK -->
-        <div class="project-card" data-category="fullstack">
+        <div class="project-card" data-category="ai tool">
+            <span class="badge badge-ai">AI</span>
+            <h3>Clip Maker</h3>
+            <p>Video içeriklerinden AI destekli otomatik klip ve özet oluşturan araç.</p>
+            <div class="tech-tags"><span>Python</span><span>Video Processing</span><span>AI</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/clip-maker" target="_blank">GitHub →</a></div>
+        </div>
+
+        <!-- ===== FULL STACK ===== -->
+        <div class="project-card" data-category="fullstack ai">
             <span class="badge badge-fullstack">Full Stack</span>
             <h3>Krashen App</h3>
             <p>Comprehensible Input teorisini AI ile buluşturan dil öğrenme platformu. Asenkron task yönetimi, Redis önbellekleme ve JWT kimlik doğrulama.</p>
@@ -290,6 +312,22 @@
 
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Laboratory Management System</h3>
+            <p>Spring Boot, React ve PostgreSQL ile kimlik doğrulama ve yetkilendirme altyapısına sahip laboratuvar yönetim sistemi.</p>
+            <div class="tech-tags"><span>Java</span><span>Spring Boot</span><span>React</span><span>PostgreSQL</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Laboratory-Management-System-" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>IIS Log Analyzer</h3>
+            <p>Turkcell stajında geliştirilen IIS log analiz dashboard'u. Elasticsearch indexleme ve React ile gerçek zamanlı görselleştirme.</p>
+            <div class="tech-tags"><span>JavaScript</span><span>React</span><span>Elasticsearch</span><span>Python</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/iis-log-analyzer" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
             <h3>CountryVize CRM</h3>
             <p>Vize danışmanlık firması için müşteri ve başvuru takip sistemi. PHP backend ile CRM çözümü.</p>
             <div class="tech-tags"><span>PHP</span><span>MySQL</span><span>CRM</span></div>
@@ -299,49 +337,81 @@
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
             <h3>GYO Project</h3>
-            <p>Nusens GYO için geliştirilen gayrimenkul yatırım ortaklığı test ortamı. TypeScript ile full stack.</p>
+            <p>Nusens GYO için geliştirilen gayrimenkul yatırım ortaklığı yönetim platformu.</p>
             <div class="tech-tags"><span>TypeScript</span><span>React</span><span>Node.js</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/gyo-project" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
-            <h3>IIS Log Analyzer</h3>
-            <p>Turkcell stajında geliştirilen IIS log analiz dashboard'u. Elasticsearch ve React ile gerçek zamanlı veri görselleştirme.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>React</span><span>Elasticsearch</span><span>Python</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/iis-log-analyzer" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>ECommerce Project</h3>
-            <p>Python tabanlı e-ticaret backend altyapısı. Ürün yönetimi, sipariş ve ödeme modülleri.</p>
-            <div class="tech-tags"><span>Python</span><span>Backend</span><span>REST API</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ECommerceProject" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Accountment App</h3>
-            <p>Muhasebe ve finansal takip uygulaması. Gelir-gider yönetimi ile raporlama.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>Node.js</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/AccountmentApp" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
             <h3>Gelir Gider Takip</h3>
-            <p>Kişisel ve kurumsal gelir-gider yönetim sistemi.</p>
+            <p>Kişisel ve kurumsal gelir-gider yönetimi, raporlama ve bütçe planlama sistemi.</p>
             <div class="tech-tags"><span>Python</span><span>Backend</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/gelir_gider" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Accountment App</h3>
+            <p>Muhasebe ve finansal kayıt takip uygulaması. Gelir-gider yönetimi ve raporlama.</p>
+            <div class="tech-tags"><span>JavaScript</span><span>Node.js</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/AccountmentApp" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Student Management System</h3>
+            <p>ASP.NET ile geliştirilen öğrenci yönetim CRUD uygulaması. .NET ekosistemi deneyimi.</p>
+            <div class="tech-tags"><span>C#</span><span>ASP.NET</span><span>CRUD</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Student-Management-System" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Currency Converter</h3>
+            <p>React.js ile geliştirilmiş, döviz API entegrasyonlu gerçek zamanlı kur dönüştürücü.</p>
+            <div class="tech-tags"><span>React.js</span><span>JavaScript</span><span>API</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/currency-converter" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
             <h3>ToDo App (Go)</h3>
-            <p>Go programlama dili ile geliştirilmiş minimalist görev yönetim uygulaması.</p>
+            <p>Go programlama dili ile geliştirilmiş RESTful görev yönetim uygulaması.</p>
             <div class="tech-tags"><span>Go</span><span>REST API</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/ToDoApp" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Restaurant Management System</h3>
+            <p>Java ile geliştirilmiş restoran sipariş ve yönetim sistemi.</p>
+            <div class="tech-tags"><span>Java</span><span>OOP</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/RestaurantManagementSystem" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Periyodik Arıtma Kontrol</h3>
+            <p>Arıtma tesislerinin periyodik kontrol ve bakım takip sistemi.</p>
+            <div class="tech-tags"><span>TypeScript</span><span>Automation</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Periyodik-Ar-tma-Kontrol-" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Bildirim Sistemi</h3>
+            <p>Veritabanı destekli bildirim yönetim sistemi. Otomatik uyarı ve bildirim altyapısı.</p>
+            <div class="tech-tags"><span>HTML</span><span>JavaScript</span><span>Database</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Bildirim_Botu_db" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Greencard Form Types</h3>
+            <p>Green Card başvuru form tiplerini yöneten ve doğrulayan JavaScript uygulaması.</p>
+            <div class="tech-tags"><span>JavaScript</span><span>Forms</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/greencard-form-types" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
@@ -352,7 +422,15 @@
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/YZTA-Grup165" target="_blank">GitHub →</a></div>
         </div>
 
-        <!-- MOBİL -->
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>Discord Ödev Takip</h3>
+            <p>T3 Vakfı için geliştirilmiş Discord ödev takip ve yönetim botu.</p>
+            <div class="tech-tags"><span>Python</span><span>Discord API</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/discord-odev-t3" target="_blank">GitHub →</a></div>
+        </div>
+
+        <!-- ===== MOBİL ===== -->
         <div class="project-card" data-category="mobile ai">
             <span class="badge badge-mobile">Mobil</span>
             <h3>Teknofest 5G Yol Güvenliği</h3>
@@ -364,7 +442,7 @@
         <div class="project-card" data-category="mobile fullstack">
             <span class="badge badge-mobile">Mobil</span>
             <h3>Acil Kan</h3>
-            <p>Acil kan ihtiyacını karşılamak için bağışçı-hasta eşleştirmesi yapan cross-platform uygulama. TypeScript backend ve Flutter mobil.</p>
+            <p>Acil kan ihtiyacını karşılamak için bağışçı-hasta eşleştirmesi yapan cross-platform uygulama.</p>
             <div class="tech-tags"><span>TypeScript</span><span>Dart/Flutter</span><span>Docker</span><span>PostgreSQL</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/acilkan" target="_blank">GitHub →</a></div>
         </div>
@@ -372,110 +450,62 @@
         <div class="project-card" data-category="mobile">
             <span class="badge badge-mobile">Mobil</span>
             <h3>Eflatun Mobil</h3>
-            <p>React Native ile geliştirilmiş mobil uygulama.</p>
+            <p>React Native ile geliştirilmiş cross-platform mobil uygulama.</p>
             <div class="tech-tags"><span>JavaScript</span><span>React Native</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/EflatunMobil" target="_blank">GitHub →</a></div>
         </div>
 
-        <!-- ARAÇ & OTOMASYON -->
-        <div class="project-card" data-category="tool data">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Trendyol DataLogs Scraper</h3>
-            <p>Trendyol pazaryerinden ürün verisi toplayan ve loglayan otomatik veri çekme aracı.</p>
-            <div class="tech-tags"><span>Python</span><span>Scraping</span><span>Data</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Trendyol-dataLogs-scraper" target="_blank">GitHub →</a></div>
+        <div class="project-card" data-category="mobile">
+            <span class="badge badge-mobile">Mobil</span>
+            <h3>Sayı Tahmin Oyunu</h3>
+            <p>Android Studio ve Java ile geliştirilmiş interaktif sayı tahmin oyunu.</p>
+            <div class="tech-tags"><span>Java</span><span>Android</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/SayiTahminOyunu" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="tool data">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Sahibinden Scraper</h3>
-            <p>Sahibinden.com ilan verilerini yapısal olarak çeken ve analiz eden araç.</p>
-            <div class="tech-tags"><span>Python</span><span>HTML</span><span>Scraping</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/sahibinden_scraper" target="_blank">GitHub →</a></div>
+        <div class="project-card" data-category="mobile">
+            <span class="badge badge-mobile">Mobil</span>
+            <h3>Basit Hesap Makinesi</h3>
+            <p>Android Studio ve Java ile geliştirilmiş hesap makinesi uygulaması.</p>
+            <div class="tech-tags"><span>Java</span><span>Android</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/BasitHesapMakinesi" target="_blank">GitHub →</a></div>
         </div>
 
+        <!-- ===== ARAÇ & IoT ===== -->
         <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Sahibinden Periyodik</h3>
-            <p>Sahibinden ilanlarını belirli aralıklarla takip eden periyodik kontrol botu.</p>
-            <div class="tech-tags"><span>Python</span><span>Automation</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/sahibinden_periyodik" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Periyodik Arıtma Kontrol</h3>
-            <p>Periyodik arıtma sistemlerinin kontrolünü otomatize eden TypeScript tabanlı uygulama.</p>
-            <div class="tech-tags"><span>TypeScript</span><span>Automation</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Periyodik-Ar-tma-Kontrol-" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
+            <span class="badge badge-tool">IoT</span>
             <h3>Tapo Plug CLI</h3>
-            <p>Tapo P100 akıllı priz kontrolü için CLI ve Python kütüphanesi. IoT cihaz yönetimi.</p>
+            <p>Tapo P100 akıllı priz kontrolü için CLI ve Python kütüphanesi. IoT cihaz yönetimi ve otomasyon.</p>
             <div class="tech-tags"><span>Python</span><span>CLI</span><span>IoT</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/tapo-plug-cli" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Bildirim Botu DB</h3>
-            <p>Veritabanı destekli bildirim botu. Otomatik uyarı ve bildirim sistemi.</p>
-            <div class="tech-tags"><span>HTML</span><span>JavaScript</span><span>Bot</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Bildirim_Botu_db" target="_blank">GitHub →</a></div>
+            <span class="badge badge-tool">SDK</span>
+            <h3>M6800 SDK</h3>
+            <p>M6800 endüstriyel cihazı için Python SDK. Donanım iletişimi ve kontrol kütüphanesi.</p>
+            <div class="tech-tags"><span>Python</span><span>SDK</span><span>Hardware</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/M6800_SDK" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="tool">
+        <div class="project-card" data-category="tool fullstack">
             <span class="badge badge-tool">Araç</span>
-            <h3>Telegram Schengen Bot</h3>
-            <p>Schengen vize randevu durumlarını takip eden ve Telegram üzerinden bildirim gönderen bot.</p>
-            <div class="tech-tags"><span>Python</span><span>Telegram API</span><span>Bot</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/telegram-schengen-bot" target="_blank">GitHub →</a></div>
+            <h3>Java Text Editor</h3>
+            <p>Java ile geliştirilmiş masaüstü metin editörü. Dosya yönetimi ve sözdizimi desteği.</p>
+            <div class="tech-tags"><span>Java</span><span>Swing</span><span>Desktop</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/javaBasicTextEditor" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Visa Scripts</h3>
-            <p>Vize başvuru süreçlerini otomatize eden script koleksiyonu.</p>
-            <div class="tech-tags"><span>Python</span><span>Automation</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/visa-scripts" target="_blank">GitHub →</a></div>
+        <!-- ===== VERİ & ANALİTİK ===== -->
+        <div class="project-card" data-category="data">
+            <span class="badge badge-data">Veri</span>
+            <h3>Trendyol Data Analysis</h3>
+            <p>Trendyol pazaryeri ürün verilerini analiz eden ve raporlayan veri pipeline'ı.</p>
+            <div class="tech-tags"><span>Python</span><span>Data Analysis</span><span>Pandas</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Trendyol-dataLogs-scraper" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Clip Maker</h3>
-            <p>Video içeriklerinden otomatik klip oluşturan Python aracı.</p>
-            <div class="tech-tags"><span>Python</span><span>Video Processing</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/clip-maker" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Greencard Form Types</h3>
-            <p>Green Card başvuru form tiplerini yöneten JavaScript aracı.</p>
-            <div class="tech-tags"><span>JavaScript</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/greencard-form-types" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>OSM Token Ads</h3>
-            <p>OpenStreetMap tabanlı token ve reklam yönetim sistemi.</p>
-            <div class="tech-tags"><span>JavaScript</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/osm-token-ads" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Discord Ödev Botu</h3>
-            <p>T3 Vakfı için geliştirilmiş Discord ödev takip ve yönetim botu.</p>
-            <div class="tech-tags"><span>Python</span><span>Discord API</span><span>Bot</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/discord-odev-t3" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- VERİ & ANALİTİK -->
-        <div class="project-card" data-category="data tool">
+        <div class="project-card" data-category="data">
             <span class="badge badge-data">Veri</span>
             <h3>Armut Analyzer</h3>
             <p>Armut.com platformu üzerinde hizmet sağlayıcı ve pazar analizi yapan veri aracı.</p>
@@ -483,28 +513,77 @@
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/armut_analyzer" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="data tool">
-            <span class="badge badge-data">Veri</span>
-            <h3>Armut Job Finder</h3>
-            <p>Armut.com üzerinde iş fırsatlarını takip eden ve filtreleyen otomasyon aracı.</p>
-            <div class="tech-tags"><span>Python</span><span>Scraping</span><span>Automation</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/armut_job_finder" target="_blank">GitHub →</a></div>
-        </div>
-
         <div class="project-card" data-category="data fullstack">
             <span class="badge badge-data">Veri</span>
             <h3>WeatherData Analyzer</h3>
-            <p>Günlük sıcaklık ve nem verilerini işleyerek istatistiksel analiz yapan Java Swing masaüstü uygulaması.</p>
+            <p>Günlük sıcaklık ve nem verilerini istatistiksel olarak analiz eden Java Swing masaüstü uygulaması.</p>
             <div class="tech-tags"><span>Java</span><span>Swing</span><span>Statistics</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/WeatherDataAnalyzer" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">Araç</span>
-            <h3>M6800 SDK</h3>
-            <p>M6800 cihazı için Python SDK. Donanım iletişimi ve kontrol kütüphanesi.</p>
-            <div class="tech-tags"><span>Python</span><span>SDK</span><span>Hardware</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/M6800_SDK" target="_blank">GitHub →</a></div>
+        <div class="project-card" data-category="data fullstack">
+            <span class="badge badge-data">Veri</span>
+            <h3>Patika Sigorta</h3>
+            <p>Java ile geliştirilmiş sigorta yönetim ve poliçe takip sistemi.</p>
+            <div class="tech-tags"><span>Java</span><span>OOP</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/PatikaSigorta" target="_blank">GitHub →</a></div>
+        </div>
+
+        <!-- ===== OYUN & DENEYSEL ===== -->
+        <div class="project-card" data-category="game">
+            <span class="badge badge-game">Oyun</span>
+            <h3>Unity 2D Oyun</h3>
+            <p>Unity engine ile geliştirilmiş 2D oyun projesi.</p>
+            <div class="tech-tags"><span>C#</span><span>Unity</span><span>2D</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Unity2D" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="game">
+            <span class="badge badge-game">Oyun</span>
+            <h3>Kart Oyunu</h3>
+            <p>Unity ile geliştirilmiş hafıza kart eşleştirme oyunu.</p>
+            <div class="tech-tags"><span>C#</span><span>Unity</span><span>ShaderLab</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/RepoYenidenKartOyunu2" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="game">
+            <span class="badge badge-game">Oyun</span>
+            <h3>Zoo Console Game</h3>
+            <p>Java ile geliştirilmiş konsol tabanlı hayvanat bahçesi simülasyonu. OOP prensipleri uygulaması.</p>
+            <div class="tech-tags"><span>Java</span><span>OOP</span><span>Console</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ZooConsoleGame" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="game fullstack">
+            <span class="badge badge-game">Deneysel</span>
+            <h3>Fixture Builder</h3>
+            <p>Java ile geliştirilmiş lig fikstürü oluşturma algoritması.</p>
+            <div class="tech-tags"><span>Java</span><span>Algorithm</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Fixture-Builder" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="game fullstack">
+            <span class="badge badge-game">Deneysel</span>
+            <h3>BookSorter</h3>
+            <p>Sayfa sayısına ve alfabetik sıraya göre kitap sıralama algoritması.</p>
+            <div class="tech-tags"><span>Java</span><span>Sorting</span><span>Algorithm</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/BookSorter" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="game fullstack">
+            <span class="badge badge-game">Deneysel</span>
+            <h3>GenericList Project</h3>
+            <p>Generic yapılarla dinamik dizi implementasyonu. Veri yapıları çalışması.</p>
+            <div class="tech-tags"><span>Java</span><span>Generics</span><span>Data Structures</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/GenericList-Project" target="_blank">GitHub →</a></div>
+        </div>
+
+        <div class="project-card" data-category="fullstack">
+            <span class="badge badge-fullstack">Full Stack</span>
+            <h3>ManSystem</h3>
+            <p>Java ile geliştirilmiş yönetim sistemi uygulaması.</p>
+            <div class="tech-tags"><span>Java</span><span>OOP</span></div>
+            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ManSystem" target="_blank">GitHub →</a></div>
         </div>
 
     </div>
@@ -546,19 +625,19 @@
     <div class="skills-grid">
         <div class="skill-card">
             <h4>Backend & Mimari</h4>
-            <div class="skill-items"><span>Python</span><span>FastAPI</span><span>Node.js</span><span>Django</span><span>Go</span><span>PHP</span><span>Microservices</span><span>REST API</span><span>Redis</span><span>Celery</span></div>
+            <div class="skill-items"><span>Python</span><span>FastAPI</span><span>Node.js</span><span>Django</span><span>Spring Boot</span><span>Go</span><span>PHP</span><span>ASP.NET</span><span>REST API</span><span>Redis</span><span>Celery</span></div>
         </div>
         <div class="skill-card">
             <h4>AI & Veri</h4>
-            <div class="skill-items"><span>LangChain</span><span>RAG</span><span>BERT</span><span>CatBoost</span><span>LSTM</span><span>YOLO</span><span>OpenCV</span><span>ChromaDB</span><span>Pandas</span></div>
+            <div class="skill-items"><span>LangChain</span><span>RAG</span><span>BERT</span><span>CatBoost</span><span>LSTM</span><span>YOLO</span><span>OpenCV</span><span>ChromaDB</span><span>Pandas</span><span>NumPy</span></div>
         </div>
         <div class="skill-card">
             <h4>Frontend & Mobil</h4>
-            <div class="skill-items"><span>React.js</span><span>Next.js</span><span>React Native</span><span>TypeScript</span><span>Flutter/Dart</span></div>
+            <div class="skill-items"><span>React.js</span><span>Next.js</span><span>React Native</span><span>TypeScript</span><span>Flutter/Dart</span><span>Android</span><span>Unity/C#</span></div>
         </div>
         <div class="skill-card">
-            <h4>DevOps & Araçlar</h4>
-            <div class="skill-items"><span>Docker</span><span>Git</span><span>Linux</span><span>CI/CD</span><span>PostgreSQL</span><span>Elasticsearch</span><span>Playwright</span></div>
+            <h4>DevOps & Veritabanı</h4>
+            <div class="skill-items"><span>Docker</span><span>Git</span><span>Linux</span><span>CI/CD</span><span>PostgreSQL</span><span>MySQL</span><span>SQLite</span><span>Elasticsearch</span></div>
         </div>
     </div>
 </section>
@@ -573,17 +652,21 @@
 </footer>
 
 <script>
-function filterProjects(category) {
-    document.querySelectorAll('.filter-btn').forEach(btn => btn.classList.remove('active'));
+function filterProjects(cat) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
     event.target.classList.add('active');
-    document.querySelectorAll('.project-card').forEach(card => {
-        if (category === 'all' || card.dataset.category.includes(category)) {
-            card.style.display = '';
-        } else {
-            card.style.display = 'none';
-        }
+    let count = 0;
+    document.querySelectorAll('.project-card').forEach(c => {
+        const show = cat === 'all' || c.dataset.category.includes(cat);
+        c.style.display = show ? '' : 'none';
+        if (show) count++;
     });
+    document.getElementById('projectCount').textContent = count + ' proje gösteriliyor';
 }
+document.addEventListener('DOMContentLoaded', () => {
+    const total = document.querySelectorAll('.project-card').length;
+    document.getElementById('projectCount').textContent = total + ' proje gösteriliyor';
+});
 </script>
 
 </body>
