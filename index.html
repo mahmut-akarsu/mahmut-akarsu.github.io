@@ -121,190 +121,79 @@
         <button class="filter-btn" onclick="filterProjects('ecommerce')">E-Ticaret</button>
         <button class="filter-btn" onclick="filterProjects('ai')">AI & ML</button>
         <button class="filter-btn" onclick="filterProjects('fullstack')">Full Stack</button>
-        <button class="filter-btn" onclick="filterProjects('mobile')">Mobil</button>
-        <button class="filter-btn" onclick="filterProjects('tool')">Araç & IoT</button>
-        <button class="filter-btn" onclick="filterProjects('data')">Veri & Analitik</button>
-        <button class="filter-btn" onclick="filterProjects('game')">Oyun & Deneysel</button>
+        <button class="filter-btn" onclick="filterProjects('iot')">IoT & SDK</button>
     </div>
     <div class="project-count" id="projectCount"></div>
 
     <div class="projects-grid" id="projectsGrid">
 
-        <!-- ===== CANLI ===== -->
         <div class="project-card" data-category="live fullstack">
             <span class="badge badge-live">Canlıda</span>
-            <h3>TourPointSide</h3>
+            <h3>TourPointSide — Turizm Kiosk Platformu</h3>
             <p>Tarihi mekanların dijital tanıtımını yapan kiosk tabanlı turizm platformu. CI/CD pipeline, load test altyapısı ve otomatik deploy sistemi ile üretime alındı.</p>
             <div class="tech-tags"><span>Node.js</span><span>React</span><span>PostgreSQL</span><span>Docker</span><span>CI/CD</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/kiosk_app" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="live fullstack">
-            <span class="badge badge-live">Canlıda</span>
-            <h3>Juvo Website MVP</h3>
-            <p>Juvo Impact şirket web sitesinin MVP versiyonu. Hızlı prototipleme ile tasarlanıp canlıya alındı.</p>
-            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/juvo-website-mvp" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="live fullstack">
-            <span class="badge badge-live">Canlıda</span>
-            <h3>İklimsoy</h3>
-            <p>İklim ve çevre farkındalığı odaklı web platformu.</p>
-            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/iklimsoy" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- ===== E-TİCARET ===== -->
         <div class="project-card" data-category="ecommerce fullstack">
             <span class="badge badge-saas">E-Ticaret</span>
-            <h3>Ozon Seller Competitor</h3>
-            <p>SKU bazlı rakip kıyaslama ve kampanya fikri üreten analitik platform. Pazaryeri satıcıları için veri odaklı karar destek sistemi.</p>
+            <h3>Pazaryeri Rakip Analiz Platformu</h3>
+            <p>SKU bazlı rakip kıyaslama ve kampanya fikri üreten analitik platform. E-ticaret satıcıları için veri odaklı karar destek sistemi.</p>
             <div class="tech-tags"><span>Python</span><span>FastAPI</span><span>Data Analysis</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/ozon-seller-competitor" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ecommerce fullstack">
             <span class="badge badge-saas">E-Ticaret</span>
-            <h3>Barkod Ozon SaaS</h3>
-            <p>Ozon pazaryeri için barkod yönetimi ve ürün eşleştirme aracı. Toplu ürün işleme ve otomatik etiketleme.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>Python</span><span>Docker</span></div>
+            <h3>E-Ticaret Stok & Barkod Yönetim Paneli</h3>
+            <p>Pazaryeri operasyonları için merkezi stok takip, barkod eşleştirme ve envanter yönetim arayüzü. Docker ile containerize edildi.</p>
+            <div class="tech-tags"><span>JavaScript</span><span>React</span><span>Python</span><span>Docker</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/barkod_ozon_saas" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="ecommerce fullstack">
-            <span class="badge badge-saas">E-Ticaret</span>
-            <h3>Stok Takip — Ozon</h3>
-            <p>Ozon pazaryeri için gerçek zamanlı stok takip ve envanter yönetim paneli.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>Node.js</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/stok-takip-ozon" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ecommerce fullstack">
-            <span class="badge badge-saas">E-Ticaret</span>
-            <h3>Ozon Panel</h3>
-            <p>Ozon e-ticaret operasyonlarını tek panelden yönetmeyi sağlayan merkezi yönetim arayüzü.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>React</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ozon_panel" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ecommerce fullstack">
-            <span class="badge badge-saas">E-Ticaret</span>
-            <h3>ECommerce Project</h3>
-            <p>Python tabanlı e-ticaret backend altyapısı. Ürün kataloğu, sipariş yönetimi ve ödeme entegrasyonu.</p>
-            <div class="tech-tags"><span>Python</span><span>Backend</span><span>REST API</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ECommerceProject" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ecommerce tool">
-            <span class="badge badge-saas">E-Ticaret</span>
-            <h3>OSM Token Ads</h3>
-            <p>OpenStreetMap tabanlı konum hedeflemeli reklam ve token yönetim sistemi.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>Maps API</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/osm-token-ads" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- ===== AI & ML ===== -->
         <div class="project-card" data-category="ai">
             <span class="badge badge-ai">AI</span>
-            <h3>Deep Research Agent</h3>
+            <h3>Otonom Derin Araştırma Ajanı</h3>
             <p>LLM ve SLM destekli, çoklu kaynak üzerinden otonom araştırma yapan ajan sistemi. RAG mimarisi, vektörel bilgi tabanı ve kod üretebilen interpreter.</p>
             <div class="tech-tags"><span>Python</span><span>LangChain</span><span>RAG</span><span>ChromaDB</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/Deep-Research-Agent" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="ai ml">
+        <div class="project-card" data-category="ai">
             <span class="badge badge-ml">ML</span>
-            <h3>Etikla — Değerleme Platformu</h3>
-            <p>CatBoost modeli ile araç ve gayrimenkul değerleme tahmini yapan end-to-end ML pipeline. FastAPI backend ve monorepo mimarisi.</p>
+            <h3>Etikla — Araç & Gayrimenkul Değerleme Sistemi</h3>
+            <p>CatBoost modeli ile araç ve gayrimenkul değerleme tahmini yapan end-to-end ML pipeline. FastAPI backend, inference API ve monorepo mimarisi.</p>
             <div class="tech-tags"><span>FastAPI</span><span>CatBoost</span><span>Python</span><span>Monorepo</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/etikla" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="ai ml">
+        <div class="project-card" data-category="ai">
             <span class="badge badge-ml">ML</span>
-            <h3>Etikla Backend</h3>
-            <p>Etikla değerleme platformunun bağımsız backend servisi. Model inference API'si ve veri işleme katmanı.</p>
-            <div class="tech-tags"><span>Python</span><span>FastAPI</span><span>ML</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/etikla-backend" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ai ml">
-            <span class="badge badge-ml">ML</span>
-            <h3>LSTM Tarım Tahmini</h3>
-            <p>LSTM derin öğrenme modeli ile tarımsal su ihtiyacını tahmin eden zaman serisi analiz projesi.</p>
-            <div class="tech-tags"><span>Python</span><span>LSTM</span><span>TensorFlow</span><span>Pandas</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/lstm-agriculture-project" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ai ml">
-            <span class="badge badge-ml">ML</span>
-            <h3>YOLO Pose Detection</h3>
-            <p>CVAT XML çıktılarını YOLO formatına dönüştürüp poz algılama modeli eğiten pipeline. Etiketleme ve model eğitimi otomasyonu.</p>
+            <h3>YOLO İnsan Poz Algılama Pipeline'ı</h3>
+            <p>CVAT etiketlemelerini YOLO formatına dönüştürüp poz algılama modeli eğiten uçtan uca ML pipeline. Model eğitimi ve inference otomasyonu.</p>
             <div class="tech-tags"><span>Python</span><span>YOLO</span><span>OpenCV</span><span>CVAT</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/Yolo-Pose-Detection" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="ai">
             <span class="badge badge-ai">AI</span>
-            <h3>RAG MVP</h3>
-            <p>Retrieval-Augmented Generation mimarisinin minimal uygulaması. Vektörel arama ile bağlama dayalı yanıt üretimi.</p>
+            <h3>RAG Tabanlı Soru-Yanıt Motoru</h3>
+            <p>Retrieval-Augmented Generation mimarisi ile vektörel arama ve bağlama dayalı yanıt üretimi.</p>
             <div class="tech-tags"><span>Python</span><span>LangChain</span><span>RAG</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/rag-mvp" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="ai">
-            <span class="badge badge-ai">AI</span>
-            <h3>Web Embedding Project</h3>
-            <p>Web içeriklerini embedding vektörlerine dönüştüren ve semantik arama yapan araç.</p>
-            <div class="tech-tags"><span>Python</span><span>Embeddings</span><span>NLP</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/web_embedding_project" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ai data">
-            <span class="badge badge-ai">AI</span>
-            <h3>Anomali Detect</h3>
-            <p>Zaman serisi ve yapısal verilerdeki anomalileri tespit eden ML tabanlı analiz aracı.</p>
-            <div class="tech-tags"><span>Python</span><span>ML</span><span>Pandas</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/anomali_detect" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ai">
-            <span class="badge badge-ai">AI</span>
-            <h3>Humariz</h3>
-            <p>Yapay zeka destekli metin işleme ve dönüştürme aracı.</p>
-            <div class="tech-tags"><span>Python</span><span>NLP</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/humariz" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ai fullstack">
-            <span class="badge badge-ai">AI</span>
-            <h3>Movie Recommendation</h3>
-            <p>İçerik tabanlı ve işbirlikçi filtreleme yöntemleri ile film öneri sistemi.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>ML</span><span>Recommendation</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/movie_recommendation" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="ai tool">
-            <span class="badge badge-ai">AI</span>
-            <h3>Clip Maker</h3>
-            <p>Video içeriklerinden AI destekli otomatik klip ve özet oluşturan araç.</p>
-            <div class="tech-tags"><span>Python</span><span>Video Processing</span><span>AI</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/clip-maker" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- ===== FULL STACK ===== -->
         <div class="project-card" data-category="fullstack ai">
             <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Krashen App</h3>
-            <p>Comprehensible Input teorisini AI ile buluşturan dil öğrenme platformu. Asenkron task yönetimi, Redis önbellekleme ve JWT kimlik doğrulama.</p>
+            <h3>Krashen — AI Destekli Dil Öğrenme Platformu</h3>
+            <p>Comprehensible Input teorisini yapay zeka ile buluşturan platform. Asenkron task yönetimi, Redis önbellekleme ve JWT kimlik doğrulama.</p>
             <div class="tech-tags"><span>FastAPI</span><span>PostgreSQL</span><span>Redis</span><span>Celery</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/krashen_app" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Mindshift ERP/CRM</h3>
+            <h3>Mindshift — Kurumsal ERP/CRM Sistemi</h3>
             <p>Kurumsal kaynak planlama ve müşteri yönetim sistemi. Django REST backend ve Next.js frontend ile modüler fullstack mimari.</p>
             <div class="tech-tags"><span>Django</span><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/mindshift-fullstack" target="_blank">GitHub →</a></div>
@@ -312,278 +201,34 @@
 
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Laboratory Management System</h3>
-            <p>Spring Boot, React ve PostgreSQL ile kimlik doğrulama ve yetkilendirme altyapısına sahip laboratuvar yönetim sistemi.</p>
+            <h3>Laboratuvar Yönetim Sistemi</h3>
+            <p>Spring Boot, React ve PostgreSQL ile kimlik doğrulama ve yetkilendirme altyapısına sahip laboratuvar yönetim uygulaması.</p>
             <div class="tech-tags"><span>Java</span><span>Spring Boot</span><span>React</span><span>PostgreSQL</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/Laboratory-Management-System-" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
-            <h3>IIS Log Analyzer</h3>
-            <p>Turkcell stajında geliştirilen IIS log analiz dashboard'u. Elasticsearch indexleme ve React ile gerçek zamanlı görselleştirme.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>React</span><span>Elasticsearch</span><span>Python</span></div>
+            <h3>Sunucu Log Analiz Dashboard'u</h3>
+            <p>IIS sunucu loglarını Elasticsearch'e indexleyerek React üzerinde gerçek zamanlı analiz ve görselleştirme sağlayan dashboard.</p>
+            <div class="tech-tags"><span>React</span><span>Elasticsearch</span><span>Python</span><span>Node.js</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/iis-log-analyzer" target="_blank">GitHub →</a></div>
         </div>
 
         <div class="project-card" data-category="fullstack">
             <span class="badge badge-fullstack">Full Stack</span>
-            <h3>CountryVize CRM</h3>
-            <p>Vize danışmanlık firması için müşteri ve başvuru takip sistemi. PHP backend ile CRM çözümü.</p>
+            <h3>Danışmanlık CRM — Müşteri Takip Sistemi</h3>
+            <p>Vize danışmanlık firması için müşteri ve başvuru süreçlerini yöneten CRM uygulaması.</p>
             <div class="tech-tags"><span>PHP</span><span>MySQL</span><span>CRM</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/countrtvize-crm-app" target="_blank">GitHub →</a></div>
         </div>
 
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>GYO Project</h3>
-            <p>Nusens GYO için geliştirilen gayrimenkul yatırım ortaklığı yönetim platformu.</p>
-            <div class="tech-tags"><span>TypeScript</span><span>React</span><span>Node.js</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/gyo-project" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Gelir Gider Takip</h3>
-            <p>Kişisel ve kurumsal gelir-gider yönetimi, raporlama ve bütçe planlama sistemi.</p>
-            <div class="tech-tags"><span>Python</span><span>Backend</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/gelir_gider" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Accountment App</h3>
-            <p>Muhasebe ve finansal kayıt takip uygulaması. Gelir-gider yönetimi ve raporlama.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>Node.js</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/AccountmentApp" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Student Management System</h3>
-            <p>ASP.NET ile geliştirilen öğrenci yönetim CRUD uygulaması. .NET ekosistemi deneyimi.</p>
-            <div class="tech-tags"><span>C#</span><span>ASP.NET</span><span>CRUD</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Student-Management-System" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Currency Converter</h3>
-            <p>React.js ile geliştirilmiş, döviz API entegrasyonlu gerçek zamanlı kur dönüştürücü.</p>
-            <div class="tech-tags"><span>React.js</span><span>JavaScript</span><span>API</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/currency-converter" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>ToDo App (Go)</h3>
-            <p>Go programlama dili ile geliştirilmiş RESTful görev yönetim uygulaması.</p>
-            <div class="tech-tags"><span>Go</span><span>REST API</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ToDoApp" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Restaurant Management System</h3>
-            <p>Java ile geliştirilmiş restoran sipariş ve yönetim sistemi.</p>
-            <div class="tech-tags"><span>Java</span><span>OOP</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/RestaurantManagementSystem" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Periyodik Arıtma Kontrol</h3>
-            <p>Arıtma tesislerinin periyodik kontrol ve bakım takip sistemi.</p>
-            <div class="tech-tags"><span>TypeScript</span><span>Automation</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Periyodik-Ar-tma-Kontrol-" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Bildirim Sistemi</h3>
-            <p>Veritabanı destekli bildirim yönetim sistemi. Otomatik uyarı ve bildirim altyapısı.</p>
-            <div class="tech-tags"><span>HTML</span><span>JavaScript</span><span>Database</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Bildirim_Botu_db" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Greencard Form Types</h3>
-            <p>Green Card başvuru form tiplerini yöneten ve doğrulayan JavaScript uygulaması.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>Forms</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/greencard-form-types" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>YZTA Bootcamp Projesi</h3>
-            <p>Yapay Zeka ve Teknoloji Akademisi Bootcamp kapsamında Grup 165 tarafından geliştirilen proje.</p>
-            <div class="tech-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/YZTA-Grup165" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>Discord Ödev Takip</h3>
-            <p>T3 Vakfı için geliştirilmiş Discord ödev takip ve yönetim botu.</p>
-            <div class="tech-tags"><span>Python</span><span>Discord API</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/discord-odev-t3" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- ===== MOBİL ===== -->
-        <div class="project-card" data-category="mobile ai">
-            <span class="badge badge-mobile">Mobil</span>
-            <h3>Teknofest 5G Yol Güvenliği</h3>
-            <p>Flutter mobil uygulama ve Python ML backend ile 5G altyapısında yol güvenliği sağlayan Teknofest yarışma projesi.</p>
-            <div class="tech-tags"><span>Dart/Flutter</span><span>Python</span><span>C++</span><span>ML</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/teknofest-2026-5g-road-safety" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="mobile fullstack">
-            <span class="badge badge-mobile">Mobil</span>
-            <h3>Acil Kan</h3>
-            <p>Acil kan ihtiyacını karşılamak için bağışçı-hasta eşleştirmesi yapan cross-platform uygulama.</p>
-            <div class="tech-tags"><span>TypeScript</span><span>Dart/Flutter</span><span>Docker</span><span>PostgreSQL</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/acilkan" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="mobile">
-            <span class="badge badge-mobile">Mobil</span>
-            <h3>Eflatun Mobil</h3>
-            <p>React Native ile geliştirilmiş cross-platform mobil uygulama.</p>
-            <div class="tech-tags"><span>JavaScript</span><span>React Native</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/EflatunMobil" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="mobile">
-            <span class="badge badge-mobile">Mobil</span>
-            <h3>Sayı Tahmin Oyunu</h3>
-            <p>Android Studio ve Java ile geliştirilmiş interaktif sayı tahmin oyunu.</p>
-            <div class="tech-tags"><span>Java</span><span>Android</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/SayiTahminOyunu" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="mobile">
-            <span class="badge badge-mobile">Mobil</span>
-            <h3>Basit Hesap Makinesi</h3>
-            <p>Android Studio ve Java ile geliştirilmiş hesap makinesi uygulaması.</p>
-            <div class="tech-tags"><span>Java</span><span>Android</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/BasitHesapMakinesi" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- ===== ARAÇ & IoT ===== -->
-        <div class="project-card" data-category="tool">
+        <div class="project-card" data-category="iot">
             <span class="badge badge-tool">IoT</span>
-            <h3>Tapo Plug CLI</h3>
-            <p>Tapo P100 akıllı priz kontrolü için CLI ve Python kütüphanesi. IoT cihaz yönetimi ve otomasyon.</p>
+            <h3>Akıllı Priz Kontrol CLI & SDK</h3>
+            <p>Tapo P100 akıllı priz için Python CLI ve SDK. IoT cihaz yönetimi, zamanlama ve otomasyon desteği.</p>
             <div class="tech-tags"><span>Python</span><span>CLI</span><span>IoT</span></div>
             <div class="project-links"><a href="https://github.com/mahmut-akarsu/tapo-plug-cli" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="tool">
-            <span class="badge badge-tool">SDK</span>
-            <h3>M6800 SDK</h3>
-            <p>M6800 endüstriyel cihazı için Python SDK. Donanım iletişimi ve kontrol kütüphanesi.</p>
-            <div class="tech-tags"><span>Python</span><span>SDK</span><span>Hardware</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/M6800_SDK" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="tool fullstack">
-            <span class="badge badge-tool">Araç</span>
-            <h3>Java Text Editor</h3>
-            <p>Java ile geliştirilmiş masaüstü metin editörü. Dosya yönetimi ve sözdizimi desteği.</p>
-            <div class="tech-tags"><span>Java</span><span>Swing</span><span>Desktop</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/javaBasicTextEditor" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- ===== VERİ & ANALİTİK ===== -->
-        <div class="project-card" data-category="data">
-            <span class="badge badge-data">Veri</span>
-            <h3>Trendyol Data Analysis</h3>
-            <p>Trendyol pazaryeri ürün verilerini analiz eden ve raporlayan veri pipeline'ı.</p>
-            <div class="tech-tags"><span>Python</span><span>Data Analysis</span><span>Pandas</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Trendyol-dataLogs-scraper" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="data">
-            <span class="badge badge-data">Veri</span>
-            <h3>Armut Analyzer</h3>
-            <p>Armut.com platformu üzerinde hizmet sağlayıcı ve pazar analizi yapan veri aracı.</p>
-            <div class="tech-tags"><span>Python</span><span>Data Analysis</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/armut_analyzer" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="data fullstack">
-            <span class="badge badge-data">Veri</span>
-            <h3>WeatherData Analyzer</h3>
-            <p>Günlük sıcaklık ve nem verilerini istatistiksel olarak analiz eden Java Swing masaüstü uygulaması.</p>
-            <div class="tech-tags"><span>Java</span><span>Swing</span><span>Statistics</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/WeatherDataAnalyzer" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="data fullstack">
-            <span class="badge badge-data">Veri</span>
-            <h3>Patika Sigorta</h3>
-            <p>Java ile geliştirilmiş sigorta yönetim ve poliçe takip sistemi.</p>
-            <div class="tech-tags"><span>Java</span><span>OOP</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/PatikaSigorta" target="_blank">GitHub →</a></div>
-        </div>
-
-        <!-- ===== OYUN & DENEYSEL ===== -->
-        <div class="project-card" data-category="game">
-            <span class="badge badge-game">Oyun</span>
-            <h3>Unity 2D Oyun</h3>
-            <p>Unity engine ile geliştirilmiş 2D oyun projesi.</p>
-            <div class="tech-tags"><span>C#</span><span>Unity</span><span>2D</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Unity2D" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="game">
-            <span class="badge badge-game">Oyun</span>
-            <h3>Kart Oyunu</h3>
-            <p>Unity ile geliştirilmiş hafıza kart eşleştirme oyunu.</p>
-            <div class="tech-tags"><span>C#</span><span>Unity</span><span>ShaderLab</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/RepoYenidenKartOyunu2" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="game">
-            <span class="badge badge-game">Oyun</span>
-            <h3>Zoo Console Game</h3>
-            <p>Java ile geliştirilmiş konsol tabanlı hayvanat bahçesi simülasyonu. OOP prensipleri uygulaması.</p>
-            <div class="tech-tags"><span>Java</span><span>OOP</span><span>Console</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ZooConsoleGame" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="game fullstack">
-            <span class="badge badge-game">Deneysel</span>
-            <h3>Fixture Builder</h3>
-            <p>Java ile geliştirilmiş lig fikstürü oluşturma algoritması.</p>
-            <div class="tech-tags"><span>Java</span><span>Algorithm</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/Fixture-Builder" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="game fullstack">
-            <span class="badge badge-game">Deneysel</span>
-            <h3>BookSorter</h3>
-            <p>Sayfa sayısına ve alfabetik sıraya göre kitap sıralama algoritması.</p>
-            <div class="tech-tags"><span>Java</span><span>Sorting</span><span>Algorithm</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/BookSorter" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="game fullstack">
-            <span class="badge badge-game">Deneysel</span>
-            <h3>GenericList Project</h3>
-            <p>Generic yapılarla dinamik dizi implementasyonu. Veri yapıları çalışması.</p>
-            <div class="tech-tags"><span>Java</span><span>Generics</span><span>Data Structures</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/GenericList-Project" target="_blank">GitHub →</a></div>
-        </div>
-
-        <div class="project-card" data-category="fullstack">
-            <span class="badge badge-fullstack">Full Stack</span>
-            <h3>ManSystem</h3>
-            <p>Java ile geliştirilmiş yönetim sistemi uygulaması.</p>
-            <div class="tech-tags"><span>Java</span><span>OOP</span></div>
-            <div class="project-links"><a href="https://github.com/mahmut-akarsu/ManSystem" target="_blank">GitHub →</a></div>
         </div>
 
     </div>
